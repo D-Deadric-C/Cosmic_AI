@@ -1,0 +1,48 @@
+name: cosmic
+description: Cosmic — the unified AI operating system (Web + Mobile).
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Routing
+  go_router: ^14.2.0
+
+  # Networking
+  dio: ^5.5.0
+  http: ^1.2.2
+
+  # Models / immutability
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+  # Auth
+  supabase_flutter: ^2.5.6
+
+  # UI
+  google_fonts: ^6.2.1
+  flutter_markdown: ^0.7.3
+  flutter_svg: ^2.0.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.11
+  freezed: ^2.5.7
+  json_serializable: ^6.8.0
+  riverpod_generator: ^2.4.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/

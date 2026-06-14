@@ -1,0 +1,27 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: cosmic-staging
+resources:
+  - ../../base
+
+# Fewer replicas in staging.
+patches:
+  - target: { kind: Deployment, name: backend }
+    patch: |
+      - op: replace
+        path: /spec/replicas
+        value: 1
+  - target: { kind: HorizontalPodAutoscaler, name: backend }
+    patch: |
+      - op: replace
+        path: /spec/minReplicas
+        value: 1
+
+images:
+  - name: ghcr.io/cosmic/backend
+    newTag: staging
+  - name: ghcr.io/cosmic/ai-service
+    newTag: staging
+  - name: ghcr.io/cosmic/frontend
+    newTag: staging

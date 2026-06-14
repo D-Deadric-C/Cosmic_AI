@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="description" content="Cosmic — the unified AI operating system.">
+  <meta name="theme-color" content="#0A0B0F">
+  <title>Cosmic</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    body { background: #0A0B0F; margin: 0; }
+    #loading {
+      position: fixed; inset: 0; display: flex; align-items: center;
+      justify-content: center; color: #ECEDEF; font-family: system-ui, sans-serif;
+      font-size: 28px; font-weight: 700;
+      background: radial-gradient(circle at 50% 40%, #161329, #0A0B0F);
+    }
+  </style>
+</head>
+<body>
+  <div id="loading">Cosmic</div>
+
+  <!-- Monaco Editor loader for Cosmic Code Studio (web only). -->
+  <script src="https://cdn.jsdelivr.net/npm/monaco-editor@0.52.0/min/vs/loader.js"></script>
+
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+# Go
+/backend/bin/
+/backend/.gopath/
+*.exe
+*.test
+*.out
+vendor/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+ai-service/.venv/
+ai-service/.cargo/
+*.egg-info/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+frontend/build/
+frontend/.dart_tool/
+*.iml
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Data volumes
+deploy/data/
+
+# Local runtime (Postgres data, logs, generated previews, PDF build script)
+.run/
+/flutter/
